@@ -41,6 +41,10 @@ Both return `Err(String)` if the input is not XML or its root is not `<alert>`.
   <img src="https://raw.githubusercontent.com/artbotterell/ipaws44client/master/docs/map-window-counties.png" width="48%" alt="ipawsClient map window: Marion and Polk county outlines drawn over OpenStreetMap">
   </p>
 
+  With `gui`, it opens a window for watching alerts all day: the alerts in
+  effect for chosen grid squares (or nationwide), the selected alert's map and
+  text, and a desktop notification with a tone for each new or updated alert.
+
 ## License
 
 MIT; see [LICENSE](LICENSE).
