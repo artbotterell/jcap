@@ -34,16 +34,13 @@ Both return `Err(String)` if the input is not XML or its root is not `<alert>`.
   a command-line client for an IPAWS alert relay on 44net: it uses
   `parse_alert` to read raw CAP XML alerts so it can match their SAME codes,
   polygons, circles and UGC codes against a Maidenhead grid square.
-  With `map`, it draws each alert's area in a window:
-
-  <p>
-  <img src="https://raw.githubusercontent.com/artbotterell/ipaws44client/master/docs/map-window.png" width="48%" alt="ipawsClient map window: an alert's circle drawn over OpenStreetMap">
-  <img src="https://raw.githubusercontent.com/artbotterell/ipaws44client/master/docs/map-window-counties.png" width="48%" alt="ipawsClient map window: Marion and Polk county outlines drawn over OpenStreetMap">
-  </p>
+  With `map`, it draws each alert's area in a window.
 
   With `gui`, it opens a window for watching alerts all day: the alerts in
   effect for chosen grid squares (or nationwide), the selected alert's map and
   text, and a desktop notification with a tone for each new or updated alert.
+
+  <img src="https://raw.githubusercontent.com/artbotterell/ipaws44client/master/docs/gui-window.png" alt="ipawsClient watcher window: an Idaho State Police alert for Canyon, Ada and Payette counties selected, its county outlines filled on the map and its text below">
 
 ## License
 
